@@ -1,5 +1,7 @@
 # yifyu1122
 
+**English** · [繁體中文](https://github.com/yifyu1122/yifyu1122/blob/main/README.zh-TW.md)
+
 I like making things.
 
 Apps, websites, games, experiments, and occasionally things  
@@ -9,6 +11,16 @@ that probably didn't need to exist.
 
 
 ## Featured
+
+### 🎙️ Taiwanese Pronunciation Learning & Analysis System
+
+**Graduation capstone · 臺灣台語發音學習與分析系統**
+
+A web-based Taiwanese Hokkien pronunciation practice tool. Listen to dictionary examples, explore articulation animations, record your pronunciation, and compare the model's Tâi-lô recognition with the target. Detailed feedback includes pitch contours (F0) and time alignment (DTW).
+
+`React` · `FastAPI` · `Wav2Vec2 / CTC` · `ONNX Runtime` · `Vercel`
+
+→ [Try the live website](https://taiwanese-sound-full-test.vercel.app/)
 
 ### 🐰 Notebbit
 
