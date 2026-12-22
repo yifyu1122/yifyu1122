@@ -20,6 +20,12 @@ Notes, diaries, tasks, levels, version history, cloud sync, and a little rabbit 
 
 → [View project](https://github.com/pollux-castor2468/Notebbit_app)
 
+<p>
+  <img src="https://raw.githubusercontent.com/pollux-castor2468/Notebbit_app/main/readme-home.png" alt="Notebbit home" width="30%">
+  <img src="https://raw.githubusercontent.com/pollux-castor2468/Notebbit_app/main/readme-tasks.png" alt="Notebbit tasks" width="30%">
+  <img src="https://raw.githubusercontent.com/pollux-castor2468/Notebbit_app/main/readme-calendar.png" alt="Notebbit calendar" width="30%">
+</p>
+
 ## Other things I've built
 
 | Project | What it is |
@@ -27,7 +33,14 @@ Notes, diaries, tasks, levels, version history, cloud sync, and a little rabbit 
 | [Popcorn Test](https://github.com/yifyu1122/popcornTest) | Interactive personality quiz · [Live demo](https://yifyu1122.github.io/popcornTest/) |
 | [Luminous Haven](https://github.com/yifyu1122/luminousHaven) | Text-based magical creature collection game |
 | [FashionOdyssey](https://github.com/yifyu1122/fashionOdyssey) | Java Swing fashion-management simulation |
-| [Hamster Web](https://github.com/pollux-castor2468/hamster_web) | Hamster care and knowledge website |
+| [Hamster Web](https://github.com/pollux-castor2468/hamster_web) | Hamster care and knowledge website · [Live demo](https://pollux-castor2468.github.io/hamster_web/) |
+
+### 🐹 Hamster Web · 倉鼠調查中
+
+<p>
+  <img src="https://raw.githubusercontent.com/pollux-castor2468/hamster_web/main/readme-home.jpg" alt="倉鼠調查中首頁" width="48%">
+  <img src="https://raw.githubusercontent.com/pollux-castor2468/hamster_web/main/readme-care.jpg" alt="倉鼠照料網站的環境指南" width="48%">
+</p>
 
 ## Games & Interactive Experiments
 
