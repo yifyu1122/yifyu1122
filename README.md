@@ -35,6 +35,17 @@ Notes, diaries, tasks, levels, version history, cloud sync, and a little rabbit 
 | [FashionOdyssey](https://github.com/yifyu1122/fashionOdyssey) | Java Swing fashion-management simulation |
 | [Hamster Web](https://github.com/pollux-castor2468/hamster_web) | Hamster care and knowledge website · [Live demo](https://pollux-castor2468.github.io/hamster_web/) |
 
+### 🍿 Popcorn Test · 爆米花心理小測驗
+
+**An illustrated roommate personality quiz.** Created for the Popcorn Volunteer Club's 2024 club fair, seven dorm-life scenarios lead to one of four animal-themed roommate profiles. A lighthearted interactive quiz, not a psychological assessment.
+
+→ [Try the quiz](https://yifyu1122.github.io/popcornTest/) · [Source](https://github.com/yifyu1122/popcornTest)
+
+<p>
+  <img src="popcorn-home.jpg" alt="Popcorn Test homepage" width="48%">
+  <img src="popcorn-quiz.jpg" alt="Popcorn Test illustrated quiz" width="48%">
+</p>
+
 ### 🐹 Hamster Web · 倉鼠調查中
 
 <p>
@@ -44,8 +55,20 @@ Notes, diaries, tasks, levels, version history, cloud sync, and a little rabbit 
 
 ## Games & Interactive Experiments
 
-A few things from my gamework:
-- [Conrad](https://toast9402.itch.io/conrad)
+### ⚔️ Conrad
+
+**A 2D single-player action platformer.** A dimensional experiment has shattered reality. Explore a ruined laboratory and challenge powerful bosses in fast-paced combat using attacks, defense, and special abilities.
+
+→ [View and download on itch.io](https://toast9402.itch.io/conrad)
+
+<p>
+  <img src="https://img.itch.zone/aW1hZ2UvMzg1NzQ5MS8yMzAxMzczMS5qcGc=/original/hKVbe4.jpg" alt="Conrad laboratory combat" width="48%">
+  <img src="https://img.itch.zone/aW1hZ2UvMzg1NzQ5MS8yMzAxMzczNC5qcGc=/original/9Zs%2FOo.jpg" alt="Conrad boss battle" width="48%">
+</p>
+
+*Official gameplay screenshots from [toast9402 on itch.io](https://toast9402.itch.io/conrad).*
+
+Other game projects:
 - [Broom Patrol!!(Unfinished)](https://furyraptor-23.itch.io/broom-patrol)
 - [Frame It](https://fonserbc.itch.io/frame-it)
 - [The Lamb of Hypnos](https://mxyzplk1984.itch.io/the-lamb-of-hypnos)
