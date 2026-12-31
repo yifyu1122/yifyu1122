@@ -79,8 +79,24 @@
 
 *官方遊戲截圖來源：[toast9402 的 itch.io 作品頁](https://toast9402.itch.io/conrad).*
 
+### 🧹 Broom Patrol!!
+
+**2D 消防救援動作遊戲。** 化身騎著掃帚的消防女巫，在失火的街道中救火、拯救居民與動物，利用變貓魔法、呼叫救護車，挑戰最高分。為 Girls Game Jam 2025 團隊合作作品。
+
+`Unity` · `C#` · `WebGL`
+
+→ [線上遊玩或下載 Windows 版](https://furyraptor-23.itch.io/broom-patrol) · [原始碼](https://github.com/nyyjen/WitchesDontBurn)
+
+支援電腦鍵盤滑鼠與手機觸控操作，手機瀏覽器已完成實機試玩。
+
+<p>
+  <img src="https://img.itch.zone/aW1hZ2UvNDEwMjE1MS8yNDQ0ODg2My5wbmc=/original/JAPfPp.png" alt="Broom Patrol 遊戲主選單" width="48%">
+  <img src="https://img.itch.zone/aW1hZ2UvNDEwMjE1MS8yNDQ0ODg3MC5wbmc=/original/p4wBBo.png" alt="Broom Patrol 消防救援遊戲畫面" width="48%">
+</p>
+
+*官方截圖來源：[itch.io 作品頁](https://furyraptor-23.itch.io/broom-patrol).*
+
 其他遊戲作品：
-- [Broom Patrol!!(Unfinished)](https://furyraptor-23.itch.io/broom-patrol)
 - [Frame It](https://fonserbc.itch.io/frame-it)
 - [The Lamb of Hypnos](https://mxyzplk1984.itch.io/the-lamb-of-hypnos)
 

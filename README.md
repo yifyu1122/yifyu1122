@@ -80,8 +80,24 @@ Notes, diaries, tasks, levels, version history, cloud sync, and a little rabbit 
 
 *Official gameplay screenshots from [toast9402 on itch.io](https://toast9402.itch.io/conrad).*
 
+### 🧹 Broom Patrol!!
+
+**A 2D firefighting action game.** Fly through a burning town as a firefighting witch, extinguish fires, rescue residents and animals, use cat transformation spells, and call ambulances to chase a high score. Created as a team project for Girls Game Jam 2025.
+
+`Unity` · `C#` · `WebGL`
+
+→ [Play in your browser or download for Windows](https://furyraptor-23.itch.io/broom-patrol) · [Source code](https://github.com/nyyjen/WitchesDontBurn)
+
+Desktop keyboard/mouse and mobile touch controls; tested on a physical mobile device.
+
+<p>
+  <img src="https://img.itch.zone/aW1hZ2UvNDEwMjE1MS8yNDQ0ODg2My5wbmc=/original/JAPfPp.png" alt="Broom Patrol title screen" width="48%">
+  <img src="https://img.itch.zone/aW1hZ2UvNDEwMjE1MS8yNDQ0ODg3MC5wbmc=/original/p4wBBo.png" alt="Broom Patrol firefighting gameplay" width="48%">
+</p>
+
+*Official screenshots from the [itch.io game page](https://furyraptor-23.itch.io/broom-patrol).*
+
 Other game projects:
-- [Broom Patrol!!(Unfinished)](https://furyraptor-23.itch.io/broom-patrol)
 - [Frame It](https://fonserbc.itch.io/frame-it)
 - [The Lamb of Hypnos](https://mxyzplk1984.itch.io/the-lamb-of-hypnos)
 
